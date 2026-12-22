@@ -1,5 +1,24 @@
 [
   {
+    "id": "study-in-canada-pgwp-hub-reddit-20260915-1",
+    "title": "r/IntltoUSA Student Collective",
+    "platform": "Reddit",
+    "category": "Study Abroad USA",
+    "memberCount": "78,000+ members",
+    "description": "Resource and advice center for international students seeking undergraduate and graduate admission with full aid at US universities.",
+    "joinUrl": "https://www.reddit.com/r/IntltoUSA/",
+    "tags": [
+      "usa",
+      "study-abroad",
+      "admissions",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-22"
+  },
+  {
     "id": "study-in-canada-pgwp-hub-reddit-20260914-1",
     "title": "r/IELTS Preparation Mastery",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-21"
   },
   {
@@ -587,25 +606,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-18"
-  },
-  {
-    "id": "study-in-canada-pgwp-hub-reddit-20260915-1",
-    "title": "r/IntltoUSA Student Collective",
-    "platform": "Reddit",
-    "category": "Study Abroad USA",
-    "memberCount": "78,000+ members",
-    "description": "Resource and advice center for international students seeking undergraduate and graduate admission with full aid at US universities.",
-    "joinUrl": "https://www.reddit.com/r/IntltoUSA/",
-    "tags": [
-      "usa",
-      "study-abroad",
-      "admissions",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": true,
-    "isTodaysPick": false,
-    "lastUpdated": "2026-09-15"
   },
   {
     "id": "study-in-canada-pgwp-student-hub-telegram-17",
